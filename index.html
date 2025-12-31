@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <input type="text" id="display" disabled>
+    
+    <!-- Mode toggles -->
+    <button id="toggle">Switch to Scientific Mode</button>
+    <button id="theme">Switch to Light Theme</button>
+    
+    <div class="buttons basic">
+      <!-- Basic buttons -->
+      <button>7</button><button>8</button><button>9</button><button>/</button>
+      <button>4</button><button>5</button><button>6</button><button>*</button>
+      <button>1</button><button>2</button><button>3</button><button>-</button>
+      <button>0</button><button>.</button><button>=</button><button>+</button>
+      <button>%</button><button>√</button><button>^</button><button id="clear">C</button>
+    </div>
+    
+    <div class="buttons scientific" style="display:none;">
+      <!-- Scientific buttons -->
+      <button>sin</button><button>cos</button><button>tan</button><button>log</button>
+      <button>ln</button><button>π</button><button>e</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

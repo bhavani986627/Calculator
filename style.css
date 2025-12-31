@@ -1,0 +1,87 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+.calculator {
+  padding: 20px;
+  border-radius: 10px;
+  transition: background 0.3s, color 0.3s;
+}
+
+#display {
+  width: 100%;
+  height: 50px;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  text-align: right;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Default: Dark Theme */
+body.dark {
+  background: #222;
+  color: #fff;
+}
+
+body.dark .calculator {
+  background: #333;
+}
+
+body.dark button {
+  background: #444;
+  color: #fff;
+}
+
+body.light {
+  background: #f4f4f4;
+  color: #000;
+}
+
+body.light .calculator {
+  background: #fff;
+}
+
+body.light button {
+  background: #ddd;
+  color: #000;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  grid-gap: 10px;
+}
+
+button {
+  height: 60px;
+  font-size: 1.2em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.1s;
+}
+
+/* Hover + Press animations */
+button:hover {
+  background: #888;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+#toggle, #theme {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+}
